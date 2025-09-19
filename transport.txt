@@ -1,0 +1,390 @@
+Private Car
+Napittachora Trail (Waterfall Trail)
+11 am and 6 pm
+892
+---
+Motorbike
+Patenga Beach
+11 am and 6 pm
+871
+---
+Motorbike
+Foy_s Lake Amusement Park
+11 am and 6 pm
+858
+---
+Private Car
+Chandranath Hill Temple
+11 am and 6 pm
+775
+---
+Microbus
+Bhatiari Lake & Sunset Point
+11 am and 6 pm
+301
+---
+Local Bus
+Boga Lake
+11 am and 6 pm
+632
+---
+Microbus
+Kaptai Lake
+11 am and 6 pm
+1421
+---
+Local Bus
+Fatikchhari Eco Park
+11 am and 6 pm
+1381
+---
+CNG Auto_rickshaw
+Lalbagh Fort
+11 am and 6 pm
+952
+---
+CNG Auto_rickshaw
+Ahsan Manzil
+11 am and 6 pm
+1166
+---
+Motorbike
+National Parliament House
+11 am and 6 pm
+355
+---
+Microbus
+Hatirjheel
+11 am and 6 pm
+1379
+---
+Local Bus
+Sonargaon Folk Arts and Crafts Museum
+11 am and 6 pm
+245
+---
+Private Car
+Panam City
+11 am and 6 pm
+560
+---
+Private Car
+Baldha Garden
+11 am and 6 pm
+1114
+---
+CNG Auto_rickshaw
+Bangabandhu Sheikh Mujibur Rahman Novo Theatre
+11 am and 6 pm
+1314
+---
+Local Bus
+Sundarbans Mangrove Forest
+11 am and 6 pm
+758
+---
+Private Car
+Karamjal Wildlife Center
+11 am and 6 pm
+1286
+---
+Microbus
+Sixty Dome Mosque
+11 am and 6 pm
+733
+---
+Motorbike
+Rabindra Complex
+11 am and 6 pm
+537
+---
+CNG Auto_rickshaw
+Bagerhat Museum
+11 am and 6 pm
+1062
+---
+Local Bus
+Mongla Port
+11 am and 6 pm
+1381
+---
+CNG Auto_rickshaw
+Hiron Point
+11 am and 6 pm
+924
+---
+Motorbike
+Katka Beach
+11 am and 6 pm
+984
+---
+Private Car
+Paharpur Buddhist Monastery
+11 am and 6 pm
+1277
+---
+CNG Auto_rickshaw
+Varendra Research Museum
+11 am and 6 pm
+1423
+---
+Local Bus
+Bagha Mosque
+11 am and 6 pm
+1132
+---
+CNG Auto_rickshaw
+Puthia Temple Complex
+11 am and 6 pm
+950
+---
+Private Car
+Choto Sona Mosque
+11 am and 6 pm
+312
+---
+Private Car
+Mahasthangarh
+11 am and 6 pm
+874
+---
+CNG Auto_rickshaw
+Gokul Medh
+11 am and 6 pm
+312
+---
+Local Bus
+Behula Lakshindar Basor Ghar
+11 am and 6 pm
+298
+---
+Private Car
+Tajhat Palace
+11 am and 6 pm
+859
+---
+Microbus
+Kantanagar Temple
+11 am and 6 pm
+831
+---
+Microbus
+Vinno Jogot Amusement Park
+11 am and 6 pm
+1142
+---
+Local Bus
+Itakumari Zamindar Bari
+11 am and 6 pm
+291
+---
+Private Car
+Ramsagar National Park
+11 am and 6 pm
+776
+---
+Local Bus
+Chini Mosque
+11 am and 6 pm
+709
+---
+Private Car
+Thakurgaon Sugar Mill
+11 am and 6 pm
+1031
+---
+CNG Auto_rickshaw
+Gangachara Bridge
+11 am and 6 pm
+943
+---
+Private Car
+Shashi Lodge
+11 am and 6 pm
+1042
+---
+Private Car
+Alexander Castle
+11 am and 6 pm
+946
+---
+CNG Auto_rickshaw
+Muktagacha Rajbari
+11 am and 6 pm
+571
+---
+Local Bus
+Bhawal National Park
+11 am and 6 pm
+243
+---
+Microbus
+Mymensingh Museum
+11 am and 6 pm
+308
+---
+Motorbike
+Garo Hill
+11 am and 6 pm
+650
+---
+Microbus
+Birishiri
+11 am and 6 pm
+1144
+---
+CNG Auto_rickshaw
+Balu River
+11 am and 6 pm
+1353
+---
+Motorbike
+Kuakata Sea Beach
+11 am and 6 pm
+956
+---
+Local Bus
+Lebur Char
+11 am and 6 pm
+1332
+---
+Motorbike
+Fatrar Char
+11 am and 6 pm
+1021
+---
+Private Car
+Guthia Mosque
+11 am and 6 pm
+1485
+---
+Microbus
+Durga Sagar
+11 am and 6 pm
+497
+---
+Motorbike
+Floating Guava Market
+11 am and 6 pm
+511
+---
+Private Car
+Kirtipasha Zamindar Bari
+11 am and 6 pm
+1366
+---
+Microbus
+Shapla Bill
+11 am and 6 pm
+1385
+---
+Private Car
+Jaflong
+11 am and 6 pm
+1133
+---
+CNG Auto_rickshaw
+Ratargul Swamp Forest
+11 am and 6 pm
+290
+---
+Motorbike
+Bichanakandi
+11 am and 6 pm
+249
+---
+CNG Auto_rickshaw
+Madhabkunda Waterfall
+11 am and 6 pm
+492
+---
+Local Bus
+Hum Hum Waterfall
+11 am and 6 pm
+969
+---
+Motorbike
+Lawachara National Park
+11 am and 6 pm
+1298
+---
+Local Bus
+Srimangal Tea Gardens
+11 am and 6 pm
+507
+---
+Local Bus
+Tanguar Haor
+11 am and 6 pm
+1094
+---
+Private Car
+Cox's Bazar Sea Beach
+11 am and 6 pm
+421
+---
+CNG Auto_rickshaw
+Inani Beach
+11 am and 6 pm
+729
+---
+Private Car
+Himchari National Park
+11 am and 6 pm
+718
+---
+Local Bus
+Marine Drive
+11 am and 6 pm
+418
+---
+CNG Auto_rickshaw
+Moheshkhali Island
+11 am and 6 pm
+1022
+---
+Local Bus
+Saint Martin's Island
+11 am and 6 pm
+503
+---
+Microbus
+Chera Dwip
+11 am and 6 pm
+225
+---
+Local Bus
+Teknaf Beach
+11 am and 6 pm
+1113
+---
+Private Car
+Dinajpur Ramsagar
+11 am and 6 pm
+976
+---
+Microbus
+Dinajpur Kantajir Temple
+11 am and 6 pm
+1223
+---
+Local Bus
+Comilla Shalban Bihar
+11 am and 6 pm
+393
+---
+Microbus
+Comilla Mainamati Museum
+11 am and 6 pm
+218
+---
+Local Bus
+Jashore Michael Madhusudan Dutt Memorial
+11 am and 6 pm
+432
+---
+CNG Auto_rickshaw
+Jashore Jamtola Math
+11 am and 6 pm
+716
+---

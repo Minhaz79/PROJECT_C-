@@ -1,0 +1,575 @@
+Rent_by_Owner House near Napittachora
+Napittachora Trail (Waterfall Trail)
+3200
+18
+---
+Radisson Blu Chattogram Bay View
+Patenga Beach
+4500
+25
+---
+Hotel Agrabad
+Patenga Beach
+2200
+37
+---
+Best Western SKS Chattogram
+Patenga Beach
+3600
+20
+---
+Foy_s Lake Resort
+Foy_s Lake Amusement Park
+2900
+20
+---
+The Peninsula Chittagong
+Foys Lake Amusement Park
+3100
+30
+---
+Grand Heritage Hotel
+Chandranath Hill Temple
+3400
+15
+---
+Bay Eastern AKS Chattogram
+Chandranath Hill Temple
+1400
+30
+---
+Paradise Inn
+Bhatiari Lake & Sunset Point
+2900
+32
+---
+Hilltop Guesthouse
+Bhatiari Lake & Sunset Point
+3800
+27
+---
+Silver Nest Lodge
+Boga Lake (Hill Tract)
+2700
+10
+---
+Royal Orchid Hotel
+Kaptai Lake
+3600
+22
+---
+Hill View Resort
+Kaptai Lake
+3500
+14
+---
+Green Valley Resort
+Fatikchhari Eco Park
+2500
+14
+---
+Parjatan Holiday Complex
+Fatikchhari Eco Park
+2800
+20
+---
+Sea Crown Hotel
+Cox_s Bazar Sea Beach
+6500
+45
+---
+Sayeman Beach Resort
+Cox_s Bazar Sea Beach
+12000
+60
+---
+Ocean Pearl Palace 
+Cox_s Bazar Sea Beach
+5800
+38
+---
+Long Beach Hotel
+Himchari Waterfall & Hilltop
+8500
+52
+---
+Royal Tulip Sea Pearl Beach Resort
+Himchari Waterfall & Hilltop
+14500
+70
+---
+Hillview Bay Resort
+Himchari Waterfall & Hilltop
+6200
+28
+---
+Inani Royal Resort
+Inani Beach
+7800
+40
+---
+Hotel Ocean Paradise
+Inani Beach
+9500
+55
+---
+Coral Reef Retreat
+Inani Beach
+6700
+33
+---
+Muscat Holiday Resort
+Laboni Point
+5500
+25
+---
+Hotel Kollol
+Laboni Point
+4800
+22
+---
+Sunwave Leisure Hotel 
+Laboni Point
+5200
+26
+---
+Hotel Golden Hill
+Ramu Buddhist Temple
+4200
+30
+---
+Sea Inn Hotel
+Ramu Buddhist Temple
+3900
+28
+---
+Buddha View Lodge 
+Ramu Buddhist Temple
+4100
+20
+---
+Hotel Media International
+Maheshkhali Island
+3800
+24
+---
+Hotel Al Gawsia
+Maheshkhali Island
+3500
+20
+---
+Island Breeze Guesthouse 
+Maheshkhali Island
+4000
+18
+---
+Hotel The Cox Today
+Sonadia Island
+9200
+58
+---
+Grace Cox Smart Hotel
+Sonadia Island
+7500
+46
+---
+Sonadia Horizon Resort 
+Sonadia Island
+6900
+32
+---
+Blue Marine Resort
+Saint Martin’s Island
+6800
+35
+---
+Neel Digante Resort
+Saint Martin’s Island
+5200
+28
+---
+Coral Blue Escape 
+Saint Martin’s Island
+5900
+22
+---
+Praasad Paradise Resort
+Chhera Dwip
+4800
+26
+---
+Sea Coral Resort
+Chhera Dwip
+4300
+24
+---
+Driftwood Beach Lodge 
+Chhera Dwip
+4600
+20
+---
+Hotel Neeshorgo
+Teknaf Wildlife Sanctuary
+4000
+22
+---
+Teknaf Beach Resort
+Teknaf Wildlife Sanctuary
+4700
+25
+---
+Wild Coast Retreat 
+Teknaf Wildlife Sanctuary
+4500
+18
+---
+Dream Stay Hotel
+Lalbagh Fort
+4000
+30
+---
+InterContinental Dhaka by IHG
+Lalbagh Fort
+16500
+23
+---
+Urban Retreat Lodge
+Ahsan Manzil
+3800
+20
+---
+Hotel Noorjahan
+Ahsan Manzil
+3800
+25
+---
+Hill View Suites
+Jatiyo Smriti Soudho (National Martyrs Memorial)
+3300
+17
+---
+Lakeside Residency
+Bangladesh National Museum
+3700
+22
+---
+Palm Resort Hotel
+Shalbon / National Botanical Garden
+3100
+16
+---
+Grand Heritage Inn
+Gazipur Safari Park
+2800
+14
+---
+Paradise Inn Suites
+Heritage Walk in Old Dhaka
+3900
+21
+---
+Silver Nest Hotel
+National Parliament (Jatiyo Sangsad Bhaban)
+4200
+25
+---
+Royal Orchid Inn
+Sundarbans Mangrove Forest
+3600
+12
+---
+Green Valley Suites
+Sixty Dome Mosque (Shat Gombuj Mosque)
+2700
+18
+---
+Dream Stay Resort
+Khulna Divisional Museum
+2900
+15
+---
+Urban Retreat Hotel
+Rupsha River & Bridge area
+2600
+20
+---
+Hill View Lodge
+Khulna University campus
+3100
+18
+---
+Lakeside Hotel
+Bonobilash Zoo (Khulna Zoo)
+2800
+14
+---
+Palm Resort Inn
+Dublar Char
+2500
+10
+---
+Grand Heritage Suites
+Katka & Karamjal in Sundarbans
+3200
+15
+---
+Paradise Inn Residency
+Kuakata Sea Beach
+4000
+28
+---
+Silver Nest Resort
+Durga Sagar (Madhabpasha Dighi)
+2700
+12
+---
+Royal Orchid Suites
+Guthia Mosque (Baitul Aman Mosque)
+3000
+20
+---
+Green Valley Residency
+Floating Guava Market (Atghar-Kuriana)
+2400
+10
+---
+Dream Stay Lodge
+Bell's Park (Bangabandhu Udyan)
+2600
+14
+---
+Urban Retreat Suites
+Oxford Mission Church (Epiphany Cathedral)
+3100
+17
+---
+Hill View Inn
+Royerkathi Zamindar Bari (Pirojpur)
+2800
+12
+---
+Lakeside Residency
+Gangamati Char / Kumirmara forest area
+2500
+14
+---
+Palm Resort Hotel
+Tajhat Palace
+3700
+25
+---
+Grand Heritage Lodge
+Vinnojogot Park (Different World Park)
+2900
+20
+---
+Paradise Inn Hotel
+Prayas Sena Binodon Park
+2400
+18
+---
+Silver Nest Suites
+Rangpur Archaeological Museum
+3100
+16
+---
+Royal Orchid Residency
+Shahid Bhashani Park
+2900
+14
+---
+Green Valley Inn
+Teesta Barrage & Resort
+3200
+20
+---
+Dream Stay Resort
+Panchagarh Zero Point (Himalayan Views)
+3600
+18
+---
+Urban Retreat Hotel
+Bhitargarh Archaeological Site
+2700
+12
+---
+Hill View Hotel
+Shilpacharya Zainul Abedin Museum
+3300
+20
+---
+Lakeside Inn
+Alexandra Castle (Iron Kuthi)
+3000
+15
+---
+Palm Resort Suites
+Shoshi Lodge (Mymensingh Rajbari)
+2900
+18
+---
+Grand Heritage Hotel
+Muktagacha Zamindar Bari & Park
+2700
+14
+---
+Paradise Inn
+Moyna Island (Maynadip)
+2400
+12
+---
+Silver Nest Lodge
+Santoshpur Rubber Garden
+3100
+20
+---
+Royal Orchid Hotel
+China Clay Lake (Birishiri region)
+2800
+16
+---
+Green Valley Resort
+Ghaghra Khan Bari Mosque
+3200
+22
+---
+Dream Stay Hotel
+Kaptai Lake
+3500
+25
+---
+Urban Retreat Lodge
+Boga Lake
+2900
+18
+---
+Hill View Suites
+Nafakhum & Remakri Falls
+2600
+14
+---
+Lakeside Residency
+Sajek Valley & Nilgiri Hills
+3800
+22
+---
+Palm Resort Hotel
+Debotakhum & Sairu Hill Resort
+3000
+18
+---
+Grand Heritage Inn
+Chader Gari (Sun Set Ride to Thanchi)
+2800
+14
+---
+Paradise Inn Suites
+Tribal Village Visits (Chakma / Marma communities)
+2500
+12
+---
+Silver Nest Hotel
+Bandarban Town & Forest Drives
+3100
+20
+---
+Royal Orchid Inn
+Kantajew Temple (Kantanagar Temple)
+2900
+15
+---
+Green Valley Suites
+Ramsagar National Park
+3000
+18
+---
+Dream Stay Resort
+Nayabad Mosque
+2700
+12
+---
+Urban Retreat Hotel
+Swapnapuri Amusement Park
+3100
+20
+---
+Hill View Lodge
+Shopnopuri Artificial Mini Zoo
+2900
+14
+---
+Lakeside Hotel
+Dinajpur Rajbari
+3200
+18
+---
+Palm Resort Inn
+Mainamati Ruins
+2800
+15
+---
+Grand Heritage Suites
+Shalban Vihara
+2700
+12
+---
+Paradise Inn Residency
+Cumilla War Cemetery
+2900
+14
+---
+Silver Nest Resort
+Dharmasagar Dighi
+3000
+20
+---
+Royal Orchid Suites
+Itakhola Mura
+2700
+15
+---
+Green Valley Residency
+Kotbari Forest
+3200
+18
+---
+Dream Stay Lodge
+Rani Kuthir
+2800
+14
+---
+Urban Retreat Suites
+Michael Madhusudan Dutta Memorial
+3000
+20
+---
+Hill View Inn
+Jashore Collectorate Park
+2700
+15
+---
+Lakeside Residency
+Benapole Land Port
+2900
+12
+---
+Palm Resort Hotel
+Godkhali Flower Garden
+3100
+20
+---
+Grand Heritage Lodge
+Bheramara Rajbari
+3300
+22
+---
+Paradise Inn Hotel
+Buruj Bagan
+2700
+15
+---
+Silver Nest Suites
+Monihar Cinema Hall (Iconic Structure)
+3000
+18
+---
